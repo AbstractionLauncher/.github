@@ -47,10 +47,11 @@
 
 | Компонент | Назначение | Статус |
 | --- | --- | --- |
-| **LaunchServer** | Серверная часть платформы | 🟢 Alpha |
-| **Launcher** | Клиентское приложение | ⚪ В планах |
+| [**LaunchServer**](https://github.com/AbstractionLauncher/Abstraction/blob/main/docs/updates.md) | Профили, синхронизация файлов и подписанные обновления с откатом | 🟢 Alpha |
+| [**Launcher**](https://github.com/AbstractionLauncher/Abstraction/blob/main/docs/game.md) | Клиент для Windows и Linux с авторизацией и запуском Minecraft через NeoForge | 🟢 Alpha |
+| [**Runtime API**](https://github.com/AbstractionLauncher/Abstraction/blob/main/docs/runtime-api.md) | Свои экраны, кнопки и логика интерфейса на JavaScript | 🟢 v1 |
 | **Modules** | Система расширений | ⚪ В планах |
-| **Documentation** | Документация проекта | ⚪ В планах |
+| [**Documentation**](https://github.com/AbstractionLauncher/Abstraction/tree/main/docs) | Установка, обновление, профили, авторизация и оформление | 🟢 Доступна |
 
 ## Разработка
 
